@@ -165,7 +165,7 @@ const sitemapXml = sitemapExists ? fs.readFileSync(path.join(DIST_DIR, 'sitemap.
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>(.*?)<\/loc>/gi)].map(m => m[1]);
 const robotsExists = fs.existsSync(path.join(DIST_DIR, 'robots.txt'));
 const rssExists = fs.existsSync(path.join(DIST_DIR, 'feed.xml'));
-const indexNowExists = fs.existsSync(path.join(DIST_DIR, 'b8e4c19a7f324d059a6e18c4b2d7f031.txt'));
+const indexNowExists = fs.existsSync(path.join(DIST_DIR, '7e54118026f54d11bcd4a942b921265a.txt'));
 
 let overlapData = {};
 const overlapPath = 'C:/Users/Administrator/.gemini/antigravity/brain/94167f42-8e60-4fba-b13e-bbe58696401e/scratch/overlap.json';

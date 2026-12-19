@@ -13,7 +13,8 @@
     "docs:preview": "vitepress preview docs",
     "check": "node \"C:/Users/Administrator/.gemini/config/skills/bing-blog-seo/scripts/check.mjs\" \"docs/.vitepress/dist\" \"https://tizituijianrank.blog\" && node \"C:/Users/Administrator/.gemini/config/skills/bing-blog-seo/scripts/overlap.mjs\" \"docs\"",
     "audit": "node scripts/audit-site.mjs && node scripts/v3-reports.mjs",
-    "audit:site": "node scripts/audit-site.mjs"
+    "audit:site": "node scripts/audit-site.mjs",
+    "indexnow": "node scripts/submit-indexnow.mjs"
   },
   "devDependencies": {
     "pagefind": "^1.3.0",
