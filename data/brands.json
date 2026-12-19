@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "edgenode",
+    "rank": 1,
+    "name": "边缘节点",
+    "englishName": "EdgeNova",
+    "featured": true,
+    "logo": "/images/brands/edgenode.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (edgenode)",
+    "positioning": "本站唯一重点推荐 · 全线 IPLC 专线 · 1x 倍率 · 不限设备数",
+    "summary": "边缘节点（EdgeNova）定位高端全线 IPLC 专线架构（最高 2.5Gbps），覆盖 200+ 全球节点，全节点 x1 倍率且不限同时在线设备数，兼顾晚高峰稳定性、多周期月付/年付（¥15/月体验包、¥89/年小包、¥23.5/月标准档）及永久不限时 200G/450G 方案。参考优惠码 xk808 / by668。",
+    "registerUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "panelUrl": "https://7m1rdjbx.lonka.click",
+    "officialSiteUrl": "https://edgenova.cc",
+    "lineType": "全线 IPLC 专线（最高 2.5Gbps，晚高峰不限速）",
+    "regions": "200+ 全球节点：香港、台湾、日本、新加坡、美国、韩国、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等",
+    "trafficMultiplier": "x1 倍率（全节点透明计费）",
+    "deviceLimit": "不限制同时使用客户端数量（Win / Mac / iOS / Android）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / Stash / v2rayN / sing-box",
+    "refundPolicy": "暂无公开退款细则（建议先选 ¥15 体验月付验证）",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "永久不限时200G",
+        "trafficGB": 200,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 168,
+        "deviceLimit": null,
+        "note": "一次性 100G 流量包，无限时长，购买后不自动重置。\n如需重置流量，支持手动重置，重置费用为原价 90%，即 ¥90（原价 ¥100 × 0.9）。\n售价：¥100（一次性购买，非订阅）。\n所有节点 x1 倍率，晚高峰不限速\n全 IPLC 专线，最大提供 2.5Gbps 速率\n原生 IP，解锁各大流媒体\n解锁 ChatGPT、TikTok\n不限制同时使用客户端数量\n高效客服响应\n备注：本套餐为一次性永久流量包，不按周期自动刷新；因此不适用于 L1–L4 的年付/两年/三年折扣规则（L1–L4 折扣仍按原规则执行）。\n节点分布：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2、英国、法国、德国、土耳其、泰国、"
+      },
+      {
+        "name": "极界·标准套餐",
+        "trafficGB": 120,
+        "monthPrice": 23.5,
+        "quarterPrice": 62,
+        "halfYearPrice": 118,
+        "yearPrice": 225,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "专属标准套餐优惠卷码：by668 立享78折❤️\n每月高速流量（120G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 85 折｜两年付 8 折｜三年付 75 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "限时年付",
+        "trafficGB": 45,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 89,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "本站优惠卷码：xk808 立享8折❤️\n每月高速流量（45G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，10元重置\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "限时体验月付小包",
+        "trafficGB": 50,
+        "monthPrice": 15,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "月付体验为体验套餐 暂不参加优惠活动\n每月高速流量（50G），所有节点 x1 倍率，高峰时段不降速\n适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "企业级加宽定制",
+        "trafficGB": 500,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 680,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "专属定制节点，根据需求单独部署，请联系客服确认线路与地区。\n独享原生 IP，专为电商、直播、企业级应用设计。\n每位用户分配独立带宽与 IP，保障稳定性与隐私安全。\n适用于跨境电商、TikTok 直播、社媒推广、远程办公等高要求场景。\n每月500g/可定制、带宽、线路地区（支持香港、日本、美国、新加坡等不限制地区）。\n价格根据配置灵活调整，详情请咨询客服。\n全 IPLC 专线接入，保障超低延迟与高稳定性。\n不限制客户端数量，可多端同时使用。\n提供一对一技术支持与优先客服通道。"
+      },
+      {
+        "name": "极界·专享套餐",
+        "trafficGB": 200,
+        "monthPrice": 35,
+        "quarterPrice": 99.75,
+        "halfYearPrice": 189,
+        "yearPrice": 357,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "本站优惠卷码：xk808 立享8折❤️\n每月高速流量（200G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 85 折｜两年付 8 折｜三年付 75 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "极界·进阶套餐",
+        "trafficGB": 250,
+        "monthPrice": 50,
+        "quarterPrice": 145,
+        "halfYearPrice": 270,
+        "yearPrice": 510,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "本站优惠卷码：xk808 立享8折❤️\n每月高速流量（250G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 85 折｜两年付 8 折｜三年付 75 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "极界·高级套餐",
+        "trafficGB": 499,
+        "monthPrice": 100,
+        "quarterPrice": 290,
+        "halfYearPrice": 540,
+        "yearPrice": 1020,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "本站优惠卷码：xk808 立享8折❤️\n每月高速流量（499G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 85 折｜两年付 8 折｜三年付 75 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "极界·极限套餐",
+        "trafficGB": 1000,
+        "monthPrice": 200,
+        "quarterPrice": 580,
+        "halfYearPrice": 1080,
+        "yearPrice": 2040,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "本站优惠卷码：xk808 立享8折❤️\n每月高速流量（1000G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 85 折｜两年付 8 折｜三年付 75 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "永久不限时450G",
+        "trafficGB": 450,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 299,
+        "deviceLimit": null,
+        "note": "一次性 450G 流量包，无限时长，购买后不自动重置。\n如需重置流量，支持手动重置，重置费用为原价 90%，即 ¥90（原价 ¥100 × 0.9）。\n售价：¥399（一次性购买，非订阅）。\n所有节点 x1 倍率，晚高峰不限速\n全 IPLC 专线，最大提供 2.5Gbps 速率\n原生 IP，解锁各大流媒体\n解锁 ChatGPT、TikTok\n不限制同时使用客户端数量\n高效客服响应\n备注：本套餐为一次性永久流量包，不按周期自动刷新；因此不适用于 L1–L4 的年付/两年/三年折扣规则（L1–L4 折扣仍按原规则执行）。\n节点分布：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2、英国、法国、德国、土耳其、泰国、"
+      }
+    ],
+    "plansStatus": "已核验 10 档公开套餐",
+    "startingMonthlyPrice": 15,
+    "startingYearlyPrice": 89,
+    "pros": [
+      "全线 IPLC 专线架构与 200+ 节点覆盖，全节点 x1 倍率透明",
+      "不限制同时在线设备数，提供 ¥15 月付体验、¥89 年付小包及 200G/450G 永久不限时方案",
+      "官方访客接口完整公开 10 档套餐与优惠规则（参考优惠码 xk808 / by668）"
+    ],
+    "cons": [
+      "标准极界月付 ¥23.5/月起，高于纯小包入门档位",
+      "具体退款细则需登录后在面板服务条款中核对"
+    ],
+    "bestFor": "追求晚高峰低抖动 IPLC 专线、多设备同时在线以及套餐规则透明的主力用户",
+    "notFor": "寻找几元钱超低价共享节点的用户",
+    "sources": [
+      "https://cristyc.edgenovaaff.cc",
+      "https://7m1rdjbx.lonka.click",
+      "https://edgenova.cc",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验官网与公开套餐"
+  },
+  {
+    "id": "jilianyun",
+    "rank": 2,
+    "name": "极连云",
+    "englishName": "JilianCloud",
+    "featured": false,
+    "logo": "/images/brands/jilianyun.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (jilianyun)",
+    "positioning": "重点次推 · 多站 BGP 中转 + 全 IPLC 专线 · 1x 倍率 · 不限设备数",
+    "summary": "极连云（JilianCloud）采用多站 BGP 中转结合全 IPLC 专线架构（最高 2.5Gbps），覆盖 150+ 节点，全节点 x1 倍率且不限制同时使用客户端数量。提供 ¥18/月（100GB）起至 1TB 月付、¥96/年（60GB/月）体验包及 ¥399（600GB）永久不限时大包，参考优惠码 JLY888。",
+    "registerUrl": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5",
+    "panelUrl": "待核实",
+    "officialSiteUrl": "待核实",
+    "lineType": "多站 BGP 中转 + 全 IPLC 专线（最高 2.5Gbps）",
+    "regions": "150+ 全球主流地区节点（香港、台湾、日本、新加坡、美国等，完整列表以官网为准）",
+    "trafficMultiplier": "x1 倍率（晚高峰不限速）",
+    "deviceLimit": "不限同时使用客户端数量",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / Stash / v2rayN",
+    "refundPolicy": "明确不接受退款服务（福建、新疆等特殊网络区域下单前需谨慎评估）",
+    "supportInfo": "官网工单系统支持（参考优惠码 JLY888）",
+    "operationStatus": "线路检测页与官网合作入口正常（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "极连云·基础套餐",
+        "trafficGB": 100,
+        "monthPrice": 18,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 172.8,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "全 IPLC 专线 · 1x 倍率 · 不限设备"
+      },
+      {
+        "name": "极连云·进阶套餐",
+        "trafficGB": 200,
+        "monthPrice": 32,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 307.2,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "全 IPLC 专线 · 1x 倍率 · 不限设备"
+      },
+      {
+        "name": "极连云·旗舰套餐",
+        "trafficGB": 500,
+        "monthPrice": 61,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 585.6,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "全 IPLC 专线 · 1x 倍率 · 不限设备"
+      },
+      {
+        "name": "极连云·尊享套餐",
+        "trafficGB": 1024,
+        "monthPrice": 122,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 1171.2,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "1TB/月 · 全 IPLC 专线 · 1x 倍率"
+      },
+      {
+        "name": "限时年付套餐体验",
+        "trafficGB": 60,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 96,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "60GB/月 · 年付体验小包"
+      },
+      {
+        "name": "极连云·不限时套餐",
+        "trafficGB": 600,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 399,
+        "deviceLimit": null,
+        "note": "一次性 600GB 永久不限时"
+      }
+    ],
+    "plansStatus": "已核验 6 档公开参考套餐",
+    "startingMonthlyPrice": 18,
+    "startingYearlyPrice": 96,
+    "pros": [
+      "¥18/月（100GB）起全 IPLC 专线且全节点 x1 倍率，100GB–1TB 档位覆盖完整",
+      "提供 ¥96/年体验包与 ¥399（600GB）大容量不限时包，不限同时在线设备数"
+    ],
+    "cons": [
+      "明确不接受退款，福建、新疆等特殊网络区域需提前谨慎评估"
+    ],
+    "bestFor": "日常办公、4K 视频、多设备共享及偏好大额 600GB 不限时流量包的用户",
+    "notFor": "需要无条件退款保障或位于特殊网络管控区域未经测试直接年付的用户",
+    "sources": [
+      "https://vipmjj01.jlyvipaff.com",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验入口与完整套餐资料"
+  },
+  {
+    "id": "guangnianti",
+    "rank": 3,
+    "name": "光年梯",
+    "englishName": "Lightyear",
+    "featured": false,
+    "logo": "/images/brands/guangnianti.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (guangnianti)",
+    "positioning": "重点次推 · 全程 IPLC 物理专线 · Hysteria 2 + VLESS · 1x 倍率",
+    "summary": "光年梯（Lightyear）采用全程 IPLC 物理专线（最高 2.5Gbps），支持 VLESS、Trojan 与 Hysteria 2 前沿协议，覆盖 120+ 节点，全节点 x1 倍率且不限设备数。提供 ¥18/月（110GB）入门版、¥89/年（50GB/月）限时包及 ¥680/月独享私人专线，参考优惠码 GNT80（8 折）。",
+    "registerUrl": "https://gnt001.gntvipaff.cc/#/?code=MGibKzrz",
+    "panelUrl": "待核实",
+    "officialSiteUrl": "待核实",
+    "lineType": "全程 IPLC 物理专线（最高 2.5Gbps）+ 独享专线选项",
+    "regions": "120+ 全球主流节点（完整地区清单以官网为准）",
+    "trafficMultiplier": "x1 倍率（晚高峰不限速）",
+    "deviceLimit": "不限同时在线客户端数量",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / sing-box / Hiddify",
+    "refundPolicy": "明确标注不提供退款服务（下单前强烈建议先月付体验）",
+    "supportInfo": "官网工单系统支持（参考优惠码 GNT80 享 8 折）",
+    "operationStatus": "线路检测页与官网合作入口正常（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "光年梯 入门版",
+        "trafficGB": 110,
+        "monthPrice": 18,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 172.8,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "IPLC 专线 · Hysteria 2 + VLESS · 1x 倍率"
+      },
+      {
+        "name": "光年梯 晋级版",
+        "trafficGB": 220,
+        "monthPrice": 34,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 326.4,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "IPLC 专线 · 1x 倍率 · 不限设备"
+      },
+      {
+        "name": "光年梯 专业版",
+        "trafficGB": 450,
+        "monthPrice": 68,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 652.8,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "IPLC 专线 · 1x 倍率 · 不限设备"
+      },
+      {
+        "name": "光年梯 至尊版",
+        "trafficGB": 900,
+        "monthPrice": 130,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 1248,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "IPLC 专线 · 1x 倍率 · 不限设备"
+      },
+      {
+        "name": "年付限时套餐",
+        "trafficGB": 50,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 89,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "50GB/月 · 轻量年付小包"
+      },
+      {
+        "name": "独享私人专线节点",
+        "trafficGB": 500,
+        "monthPrice": 680,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "500GB/月 · 独享私人专线"
+      }
+    ],
+    "plansStatus": "已核验 6 档公开参考套餐",
+    "startingMonthlyPrice": 18,
+    "startingYearlyPrice": 89,
+    "pros": [
+      "同时支持 Hysteria 2 与 VLESS 现代协议，全节点 x1 倍率且不限设备数",
+      "¥18/月（110GB）与 ¥89/年（50GB/月）性价比突出，另有独享专线可选"
+    ],
+    "cons": [
+      "明确不提供退款服务，切勿未经月付实测直接购买多年付"
+    ],
+    "bestFor": "熟悉 Mihomo / sing-box 的协议进阶用户与追求高性价比 IPLC 专线的主力用户",
+    "notFor": "需要支持退款条款才下单的用户",
+    "sources": [
+      "https://gnt001.gntvipaff.cc",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验入口与完整套餐资料"
+  },
+  {
+    "id": "sujie",
+    "rank": 4,
+    "name": "速界",
+    "englishName": "SpeedWorld",
+    "featured": false,
+    "logo": "/images/brands/sujie.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (sujie)",
+    "positioning": "IEPL 企业级专线 · 游戏低延迟 · Win/Mac/PS/Xbox 多端支持",
+    "summary": "速界（SpeedWorld）采用 IEPL 企业级专线架构，针对跨服游戏与低丢包场景优化，覆盖 160+ 节点且不限设备数，同时支持 Win/Mac/PS/Xbox 多端。提供 ¥15 单月试用、¥90/年（70GB/月）限时年付及 130GB–1000GB 常规梯度，参考优惠码 sujie888。",
+    "registerUrl": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY",
+    "panelUrl": "https://binfk.szjtfp.xyz",
+    "officialSiteUrl": "https://speedworld.cc",
+    "lineType": "IEPL 企业级专线（160+ 节点）",
+    "regions": "160+ 主流亚太与欧美节点（支持访问 ChatGPT / Claude，完整列表以官网为准）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "不限设备数（Win / Mac / PS / Xbox）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款政策（建议先选单月试用测试）",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "单月试用15元",
+        "trafficGB": 50,
+        "monthPrice": 15,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "限时体验月付小包\n每月高速流量（50G），所有节点 x1 倍率，高峰时段不降速\n适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n限时月付为体验套餐暂不参加优惠活动\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "限时年付",
+        "trafficGB": 70,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 90,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "限时年付\n每月高速流量（70G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，10元重置\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "极速版",
+        "trafficGB": 130,
+        "monthPrice": 25,
+        "quarterPrice": 70,
+        "halfYearPrice": 130,
+        "yearPrice": 230,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "极速版套餐\n每月高速流量（130G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 8 折｜两年付 7 折｜三年付 6 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等\n客服全天在线指导\n爆款！爆款！爆款！专为轻量用户设计"
+      },
+      {
+        "name": "超速版",
+        "trafficGB": 260,
+        "monthPrice": 50,
+        "quarterPrice": 142.5,
+        "halfYearPrice": 270,
+        "yearPrice": 560,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "超速版套餐\n每月高速流量（250G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 9 折｜两年付 8 折｜三年付 7 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "光速版",
+        "trafficGB": 550,
+        "monthPrice": 99,
+        "quarterPrice": 285,
+        "halfYearPrice": 540,
+        "yearPrice": 1080,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "光速版套餐\n每月高速流量（499G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 9 折｜两年付 8 折｜三年付 7 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      },
+      {
+        "name": "跃迁版",
+        "trafficGB": 1000,
+        "monthPrice": 200,
+        "quarterPrice": 570,
+        "halfYearPrice": 1080,
+        "yearPrice": 2040,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "跃迁版套餐\n每月高速流量（1000G），所有节点 x1 倍率，高峰时段不降速\n年费小包，适用于低流量用户学生党，每月自动刷新\n全 IPLC 专线网络，提供最高 2.5Gbps 稳定速率\n原生 IP 线路，轻松解锁 Netflix、Disney+、ChatGPT、TikTok 等服务\n不限制设备连接数量，多端同时登录使用\n智能流量分配与路由优化，让访问更顺畅更智能\n年付 9 折｜两年付 8 折｜三年付 7 折 优惠长期有效\n全球节点覆盖：\n香港 x20、台湾 x10、日本 x10、新加坡 x10、美国 x10、韩国 x3、马来西亚、越南、菲律宾、泰国、印度、英国、法国、德国、阿根廷等"
+      }
+    ],
+    "plansStatus": "已核验 6 档公开套餐",
+    "startingMonthlyPrice": 15,
+    "startingYearlyPrice": 90,
+    "pros": [
+      "IEPL 企业级专线，不限同时在线设备数且兼顾主机/桌面多端",
+      "公开接口提供 ¥15 单月试用、¥90/年小包及 130GB–1000GB 四档完整月/季/半年/年付梯度"
+    ],
+    "cons": [
+      "具体节点流量倍率需在官网订阅列表进一步核对"
+    ],
+    "bestFor": "跨服联机游戏玩家、低丢包需求及 300GB–1000GB 大流量影音办公用户",
+    "notFor": "必须先公开确认每条节点倍率后才注册的用户",
+    "sources": [
+      "https://wudaogang.speedworldaff.com",
+      "https://binfk.szjtfp.xyz",
+      "https://speedworld.cc",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验公开套餐与品牌资料"
+  },
+  {
+    "id": "kuaili",
+    "rank": 5,
+    "name": "快狸",
+    "englishName": "KuaiLi",
+    "featured": false,
+    "logo": "/images/brands/kuaili.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (kuaili)",
+    "positioning": "BGP 三网优化中转 + 专线备份 · 新手友好 · 低门槛月付",
+    "summary": "快狸（KuaiLi）主打新手友好与高性价比，采用 BGP 三网优化中转搭配专线备份，覆盖 140+ 节点且不限同时在线设备数。公开接口提供 ¥15/月（66GB）小套餐、¥99/年（66GB/月）小包、100G/300G 永久不限时以及美国家宽定制，参考优惠码 kl888。",
+    "registerUrl": "https://yj2081.kuailiaff.com/#/register?code=531W9eSU",
+    "panelUrl": "https://iasfa.kuailitztz2.sbs",
+    "officialSiteUrl": "https://velix.kuaili.cc",
+    "lineType": "BGP 三网优化中转 + 专线备份（140+ 节点）",
+    "regions": "140+ 含美/日/新等主流地区节点（含美国家宽定制选项）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "不限同时在线设备数",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款资料（建议先选 ¥15 月付档测试）",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "月狸月付小套餐",
+        "trafficGB": 66,
+        "monthPrice": 15,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "轻装上网，从容开启。轻量预算也能享受多地区专线网络，适合日常浏览、AI 工具及基础网络使用。                                                                      \n流量政策：66G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n长期优"
+      },
+      {
+        "name": "小狸基础版",
+        "trafficGB": 150,
+        "monthPrice": 22,
+        "quarterPrice": 62,
+        "halfYearPrice": 125,
+        "yearPrice": 255,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "150GB均衡流量，兼顾日常办公、影音娱乐与AI应用。以适中的月付预算，满足更加丰富的网络使用需求。\n流量政策：150G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n长期优惠：年付 8 折｜两年付 7 折｜三年付 6 折。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚"
+      },
+      {
+        "name": "狸王-永久不限时套餐",
+        "trafficGB": 100,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 99,
+        "deviceLimit": null,
+        "note": "是一款独立的一次性流量产品，不同于传统按月订阅的周期套餐。不会因月度周期重置而重新分配流量。按照自己的使用节奏消耗流量，适合偶尔使用、备用网络及不希望承担周期订阅费用的用户。\n一次性 100G 流量包，无限时长，购买后不自动重置。\n售价：¥99（一次性购买，非订阅）。\n所有节点 x1 倍率，晚高峰不限速\n全 IPLC 专线，最大提供 2.5Gbps 速率\n原生 IP，解锁各大流媒体\n解锁 ChatGPT、TikTok  Gemini 众多AI工具\n不限制同时使用客户端数量\n高效客服响应\n备注：本套餐为一次性永久流量包，不按周期自动刷新；因此不适用于 L1–L4 的年付/两年/三年折扣规则（L1–L4 折扣仍按原规则执行）。\n节点分布"
+      },
+      {
+        "name": "灵狸标准版",
+        "trafficGB": 300,
+        "monthPrice": 35,
+        "quarterPrice": 103,
+        "halfYearPrice": 208,
+        "yearPrice": 415,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "面向网络使用频率较高的用户，提供300GB在日常办公、高清视频、AI应用和多设备使用之间提供更充足的流量余量。无论是日常工作还是多场景网络使用，都能拥有更灵活的流量安排。\n流量政策：300G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n长期优惠：年付 8 折｜两年付 7 折｜三年付 6 折。\n节点覆盖"
+      },
+      {
+        "name": "森狸年付小套餐",
+        "trafficGB": 66,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 99,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "适合希望长期使用、同时控制网络开支的用户。一次性支付120元，即可获得一整年的订阅服务，每30天自动刷新66GB高速流量，无需每个月单独续费。相较于月狸连续购买12个月，全年可节省60元。\n流量政策：66G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n长期优惠：年付 8 折｜两年付 7 折｜三年付 6"
+      },
+      {
+        "name": "天狸顶配版",
+        "trafficGB": 1000,
+        "monthPrice": 130,
+        "quarterPrice": 370,
+        "halfYearPrice": 699,
+        "yearPrice": 1249,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "每月1000GB高速流量，为重度网络使用提供充足储备。面向高频影音、持续办公多设备使用需求，减少流量不足带来的顾虑\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n长期优惠：年付 8 折｜两年付 7 折｜三年付 6 折。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2、英国、法国、德国、土耳其、泰国、巴西等"
+      },
+      {
+        "name": "狸王-永久不限时套餐",
+        "trafficGB": 300,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 296,
+        "deviceLimit": null,
+        "note": "狸王300G为追求更大流量储备的用户提供一次性购买方案。一次购买即可获得300GB固定流量，没有每月自动刷新机制，也不需要按月支付订阅费用。相比100G版本，拥有三倍流量容量，适合更频繁的网络使用及长期流量储备需求。全节点1倍倍率，搭配IPLC专线及不限客户端数量的使用政策，让流量安排更加自由。\n一次性 300G 流量包，无限时长，购买后不自动重置。\n售价：¥296（一次性购买，非订阅）。\n所有节点 x1 倍率，晚高峰不限速\n全 IPLC 专线，最大提供 2.5Gbps 速率\n原生 IP，解锁各大流媒体\n解锁 ChatGPT、TikTok  Gemini 众多AI工具\n不限制同时使用客户端数量\n高效客服响应\n备注：本套餐为一次性永久"
+      },
+      {
+        "name": "快狸-美国家宽定制",
+        "trafficGB": 500,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 700,
+        "deviceLimit": null,
+        "note": "专属美国静态住宅IP，面向需要固定美国网络出口的专业使用场景。500GB流量配置，结合静态IP属性与独立技术支持，满足跨境业务及海外网络使用需求。（可定制任意ip）\n纯净静态 IP，非机房广播段，非 IDC 属性，专为高 IP 纯净度需求场景设计。\n提供美国原生家宽 IP，适合跨境电商店铺运营、社媒养号、TikTok 直播、ChatGPT 及流媒体解锁等场景。\n每月仅需 700 元，赠送 500G 流量，满足日常运营与高质量网络使用需求。\n支持流量重置，重置流量享 8 折优惠，灵活满足不同使用需求。\n适用于跨境电商、社媒推广、TikTok 运营、GPT/Claude使用及流媒体访问等对 IP 纯净度要求较高的场景。\n提供稳定的美国原"
+      }
+    ],
+    "plansStatus": "已核验 8 档公开套餐",
+    "startingMonthlyPrice": 15,
+    "startingYearlyPrice": 99,
+    "pros": [
+      "¥15/月（66GB）入门门槛低，不限设备数，支持主流一键订阅",
+      "同时提供 ¥99/年小包与 100G（¥99）/ 300G（¥296）永久不限时流量包"
+    ],
+    "cons": [
+      "非全线路纯物理专线，重度跨境办公建议结合本地实测或搭配专线备用"
+    ],
+    "bestFor": "首次接触机场订阅的新手用户与 15–35 元/月性价比用户",
+    "notFor": "全天候重度依赖纯 IPLC 物理专线的用户",
+    "sources": [
+      "https://yj2081.kuailiaff.com",
+      "https://iasfa.kuailitztz2.sbs",
+      "https://velix.kuaili.cc",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验公开套餐与品牌资料"
+  },
+  {
+    "id": "kexinyun",
+    "rank": 6,
+    "name": "可信云",
+    "englishName": "Kosing",
+    "featured": false,
+    "logo": "/images/brands/kexinyun.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (kexinyun)",
+    "positioning": "IEPL 专线 · VLESS/Trojan 现代协议 · 梯度清晰与轻量不限时",
+    "summary": "可信云（Kosing）强调高强度加密传输与 IEPL 专线架构，支持 VLESS 与 Trojan 现代协议，覆盖 110+ 节点。公开接口提供 ¥50/50G 轻量不限时、¥96/年（60GB/月）小礼包及 ¥25/月（150GB）至 ¥200/月（1200GB）比例梯度套餐，参考优惠码 kxy80（8 折）。",
+    "registerUrl": "https://shadow_vps.kosingaff.com/#/register?code=R2ekQaIx",
+    "panelUrl": "https://sygzfd.kexintztz2.xyz",
+    "officialSiteUrl": "https://kosing.cc",
+    "lineType": "IEPL 专线（支持 VLESS / Trojan 协议，110+ 节点）",
+    "regions": "110+ 常见美/日/新等主流地区节点（完整列表以官网为准）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "全平台支持（具体并发数以官网为准）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN / sing-box",
+    "refundPolicy": "暂无公开退款资料（请以面板服务条款为准）",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "可信云年费小礼包",
+        "trafficGB": 60,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": 96,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "🔥 年付更省 | 60GB/月+不限设备 | 60+节点 | 解锁Netflix/ChatGPT | 晚高峰不降速 | ¥ 96/年 | 长期稳定不折腾\n流量政策：60G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2等"
+      },
+      {
+        "name": "基础版（Basic）",
+        "trafficGB": 150,
+        "monthPrice": 25,
+        "quarterPrice": 71.25,
+        "halfYearPrice": 135,
+        "yearPrice": 255,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "🔥 最多人选 | 150GB/月+不限设备 | 60+节点 | 解锁Netflix/ChatGPT | ¥ 25/月 | 更稳更划算\n流量政策：150G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2等"
+      },
+      {
+        "name": "标准版（Standard）",
+        "trafficGB": 300,
+        "monthPrice": 50,
+        "quarterPrice": 142.5,
+        "halfYearPrice": 270,
+        "yearPrice": 510,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "🔥 畅玩 | 300GB/月+不限设备 | 60+节点 | 解锁Netflix/ChatGPT | ¥ 50/月 | 更稳更划算\n流量政策：300G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2等"
+      },
+      {
+        "name": "专业版（Pro）",
+        "trafficGB": 600,
+        "monthPrice": 100,
+        "quarterPrice": 285,
+        "halfYearPrice": 540,
+        "yearPrice": 1020,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "🔥 畅玩 | 600GB/月+不限设备 | 60+节点 | 解锁Netflix/ChatGPT | ¥ 100/月 | 更稳更划算\n流量政策：600G/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2等"
+      },
+      {
+        "name": "旗舰版（Ultimate）",
+        "trafficGB": 1200,
+        "monthPrice": 200,
+        "quarterPrice": 570,
+        "halfYearPrice": 1080,
+        "yearPrice": 2040,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "🔥 畅玩 | 1.2TB/月+不限设备 | 60+节点 | 解锁Netflix/ChatGPT | ¥ 200/月 | 更稳更划算\n流量政策：1.2TB/月高速流量（全节点 x1，晚高峰不降速）。\n刷新规则：每 30 天自动刷新流量。\n网络带宽：全 IEPL专线，低延迟；单节点峰值至 2.5Gbps。\n解锁能力：原生 IP，支持 Netflix / Disney+ / ChatGPT / TikTok。\n设备并发：多设备不限量同时在线（电脑/手机/路由器）。\n路由策略：智能路由自动择优，稳定顺滑。\n客服支持：专业客服，快速响应。\n节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2等"
+      },
+      {
+        "name": "可信云轻量不限时",
+        "trafficGB": 50,
+        "monthPrice": null,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": 50,
+        "deviceLimit": null,
+        "note": "仅限前1w名用户，售完即止\n- 永久不限时50G｜性能全一样\n- 全IEPL专线｜不限｜不限制设备数量\n- 原生IP解锁流媒体\n- 解锁 Chatgpt｜Tiktok\n- 高效客服响应\n- 不限制客户端\n- 60+顶级专线节点，覆盖港/台/新/日/美/等地区\n- 永久流量包不参与任何活动"
+      }
+    ],
+    "plansStatus": "已核验 6 档公开套餐",
+    "startingMonthlyPrice": 25,
+    "startingYearlyPrice": 96,
+    "pros": [
+      "支持 VLESS/Trojan 现代协议与 IEPL 专线，公开 6 档规整梯度套餐",
+      "提供 ¥50/50G 轻量不限时与 ¥96/年（60GB/月）低门槛方案"
+    ],
+    "cons": [
+      "具体并发设备上限与节点倍率需登录后在面板查看"
+    ],
+    "bestFor": "偏好 VLESS/Trojan 协议、需要轻量不限时备用或规整流量梯度的用户",
+    "notFor": "购买前必须明确看到全节点倍率与并发上限数字的用户",
+    "sources": [
+      "https://shadow_vps.kosingaff.com",
+      "https://sygzfd.kexintztz2.xyz",
+      "https://kosing.cc",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验公开套餐与品牌资料"
+  },
+  {
+    "id": "yunjiexian",
+    "rank": 7,
+    "name": "云界线",
+    "englishName": "Yunjiexian",
+    "featured": false,
+    "logo": "/images/brands/yunjiexian.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (yunjiexian)",
+    "positioning": "IEPL 基础专线 · 低成本备用 · 7 折优惠码 yjx888",
+    "summary": "云界线（Yunjiexian）主打 IEPL 基础专线方案，覆盖 120+ 节点并支持全平台通用客户端。月付原价 ¥22/月起，使用参考 7 折优惠码 yjx888 后约 ¥15.4/月起，适合轻量日常访问或作为第二条低成本备用专线。",
+    "registerUrl": "https://youxia01.yunjiexianaff.com/#/?code=XSJTV7XT",
+    "panelUrl": "https://rasedgw.yunjie162.lol",
+    "officialSiteUrl": "https://bghdry.yunjie162.lol",
+    "lineType": "IEPL 基础专线（120+ 节点）",
+    "regions": "120+ 含美/日/新等主流地区节点（完整列表以官网为准）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "以官网为准",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款资料（建议先月付测试）",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "IEPL 基础方案（7 折参考）",
+        "trafficGB": null,
+        "monthPrice": 15.4,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "原价 ¥22/月，参考优惠码 yjx888 享 7 折；具体流量档位以官网为准"
+      }
+    ],
+    "plansStatus": "已核验参考起步价（原价 ¥22/月，7 折后约 ¥15.4/月起）",
+    "startingMonthlyPrice": 15.4,
+    "startingYearlyPrice": null,
+    "pros": [
+      "折后 ¥15.4/月起门槛较低，适合作为低成本备用 IEPL 线路",
+      "已核验官方线路检测页、面板入口（rasedgw.yunjie162.lol）及官方图标"
+    ],
+    "cons": [
+      "具体月度流量配额与倍率需注册登录面板后核对"
+    ],
+    "bestFor": "轻量日常浏览或寻找第二条备用 IEPL 专线的用户",
+    "notFor": "需要未登录即可查看全档位流量表的用户",
+    "sources": [
+      "https://youxia01.yunjiexianaff.com",
+      "https://rasedgw.yunjie162.lol",
+      "https://bghdry.yunjie162.lol",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验面板入口与品牌资料"
+  },
+  {
+    "id": "dalaoyun",
+    "rank": 8,
+    "name": "大佬云",
+    "englishName": "Dalaoyun",
+    "featured": false,
+    "logo": "/images/brands/dalaoyun.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (dalaoyun)",
+    "positioning": "多线 IEPL 专线 + 多地 BGP · 180+ 节点 · 家庭多终端并发",
+    "summary": "大佬云（Dalaoyun）采用多线 IEPL 专线结合多地 BGP 节点，覆盖 180+ 全球节点，适合家庭多设备共享、AI 工具与日常高清流媒体使用。月付原价 ¥23/月起，使用参考 7 折优惠码 dly88 后约 ¥16.1/月起。",
+    "registerUrl": "https://liu01.dalaoyunaff.com/#/?code=LqIwc3Nf",
+    "panelUrl": "https://5eun271j.dlydalao.sbs",
+    "officialSiteUrl": "https://vip.dalaocloud.com/",
+    "lineType": "多线 IEPL 专线 + 多地 BGP 节点（180+ 节点）",
+    "regions": "180+ 全球主流地区节点（完整列表以官网为准）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "支持家庭多终端同时在线（具体上限以官网为准）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款资料",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "多线 IEPL 起步档（7 折参考）",
+        "trafficGB": null,
+        "monthPrice": 16.1,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "原价 ¥23/月，参考优惠码 dly88 享 7 折；具体流量档位以官网为准"
+      }
+    ],
+    "plansStatus": "已核验参考起步价（原价 ¥23/月，7 折后约 ¥16.1/月起）",
+    "startingMonthlyPrice": 16.1,
+    "startingYearlyPrice": null,
+    "pros": [
+      "多线 IEPL + 多地 BGP 架构，180+ 节点覆盖较广，支持家庭多终端并发",
+      "已核验官方线路检测页、面板入口与官方图标"
+    ],
+    "cons": [
+      "公开访客接口未返回各档位明细，需登录后核对"
+    ],
+    "bestFor": "家庭多设备共享、AI 工具与日常高清流媒体用户",
+    "notFor": "需在注册前查看所有套餐详细流量配额的用户",
+    "sources": [
+      "https://liu01.dalaoyunaff.com",
+      "https://5eun271j.dlydalao.sbs",
+      "https://vip.dalaocloud.com/",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验面板入口与品牌资料"
+  },
+  {
+    "id": "huanqiuti",
+    "rank": 9,
+    "name": "环球梯",
+    "englishName": "Huanqiuti",
+    "featured": false,
+    "logo": "/images/brands/huanqiuti.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (huanqiuti)",
+    "positioning": "BGP 中转 + IEPL 混合 · 轻办公入门 · 7 折优惠码 HQ66",
+    "summary": "环球梯（Huanqiuti）采用 BGP 中转搭配 IEPL 专线，覆盖 100+ 主流热门节点，配置简单、入门门槛低。月付原价 ¥22/月起，使用参考 7 折优惠码 HQ66 后约 ¥15.4/月起，适合轻办公与普通网页浏览用户。",
+    "registerUrl": "https://123pps01.huanqiutiaff.com/#/?code=1T3PsUTF",
+    "panelUrl": "https://asdfla92.huanqiutt.xyz",
+    "officialSiteUrl": "https://vip.huanqiuti.com/",
+    "lineType": "BGP 中转 + IEPL 混合专线（100+ 节点）",
+    "regions": "100+ 主流热门地区（冷门小众国家覆盖较少）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "全平台客户端支持（具体并发数以官网为准）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款资料",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "BGP+IEPL 入门档（7 折参考）",
+        "trafficGB": null,
+        "monthPrice": 15.4,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "原价 ¥22/月，参考优惠码 HQ66 享 7 折；具体流量档位以官网为准"
+      }
+    ],
+    "plansStatus": "已核验参考起步价（原价 ¥22/月，7 折后约 ¥15.4/月起）",
+    "startingMonthlyPrice": 15.4,
+    "startingYearlyPrice": null,
+    "pros": [
+      "BGP + IEPL 混合架构入门门槛低，折后约 ¥15.4/月起",
+      "已核验官方线路检测页、面板入口与官方图标"
+    ],
+    "cons": [
+      "100+ 节点规模中等，冷门小众国家覆盖较少，详细套餐需登录后核对"
+    ],
+    "bestFor": "首次尝试机场服务的新手与日常轻办公用户",
+    "notFor": "需要大量冷门小众国家节点的专业用户",
+    "sources": [
+      "https://123pps01.huanqiutiaff.com",
+      "https://asdfla92.huanqiutt.xyz",
+      "https://vip.huanqiuti.com/",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验面板入口与品牌资料"
+  },
+  {
+    "id": "shandianshu",
+    "rank": 10,
+    "name": "闪电鼠",
+    "englishName": "Shandianshu",
+    "featured": false,
+    "logo": "/images/brands/shandianshu.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (shandianshu)",
+    "positioning": "IEPL 双入口冗余 · 稳定主线 · 7 折优惠码 sd88",
+    "summary": "闪电鼠（Shandianshu）采用 IEPL 双入口冗余架构以降低单点故障风险，覆盖 110+ 节点并支持全平台客户端。月付原价 ¥22/月起，使用参考 7 折优惠码 sd88 后约 ¥15.4/月起，适合重视日常办公与高清流媒体稳定性的用户。",
+    "registerUrl": "https://eothvip01.shandianshuaff.com/#/?code=EfJpujr9",
+    "panelUrl": "https://0h6of017.shandianshutt.xyz",
+    "officialSiteUrl": "https://vip.shandianshu.net/",
+    "lineType": "IEPL 双入口冗余专线（110+ 节点）",
+    "regions": "110+ 主流热门地区（完整列表以官网为准）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "全平台客户端支持（具体并发数以官网为准）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款资料",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "IEPL 双入口主线档（7 折参考）",
+        "trafficGB": null,
+        "monthPrice": 15.4,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "原价 ¥22/月，参考优惠码 sd88 享 7 折；具体流量档位以官网为准"
+      }
+    ],
+    "plansStatus": "已核验参考起步价（原价 ¥22/月，7 折后约 ¥15.4/月起）",
+    "startingMonthlyPrice": 15.4,
+    "startingYearlyPrice": null,
+    "pros": [
+      "IEPL 双入口冗余设计抗单点故障能力较好",
+      "已核验官方线路检测页、面板入口与官方图标"
+    ],
+    "cons": [
+      "具体套餐流量档位与倍率需在注册后核对"
+    ],
+    "bestFor": "重视日常办公与 4K 流媒体连接稳定性的主线路用户",
+    "notFor": "需要未登录即查阅全部细则的用户",
+    "sources": [
+      "https://eothvip01.shandianshuaff.com",
+      "https://0h6of017.shandianshutt.xyz",
+      "https://vip.shandianshu.net/",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验面板入口与品牌资料"
+  },
+  {
+    "id": "liulianyun",
+    "rank": 11,
+    "name": "榴莲云",
+    "englishName": "Liulianyun",
+    "featured": false,
+    "logo": "/images/brands/liulianyun.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (liulianyun)",
+    "positioning": "IPLC / IEPL 组合专线 · 地区均衡 · 7 折优惠码 ll88",
+    "summary": "榴莲云（Liulianyun）采用 IPLC/IEPL 组合专线，覆盖 120+ 节点且地区分布较为均衡，侧重高清流媒体播放与日常浏览。月付原价 ¥24/月起，使用参考 7 折优惠码 ll88 后约 ¥16.8/月起。",
+    "registerUrl": "https://853vip01.liulianyunaff.com/#/?code=cFwn3C3v",
+    "panelUrl": "https://2t216tg6.liulianzzztttzt.sbs",
+    "officialSiteUrl": "https://vip.liuliancloud.com/",
+    "lineType": "IPLC / IEPL 组合专线（120+ 节点）",
+    "regions": "120+ 地区分布均衡（含美/日/新等主流节点）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "全平台客户端支持（具体并发数以官网为准）",
+    "clients": "Clash Verge Rev / Mihomo / Shadowrocket / v2rayN",
+    "refundPolicy": "暂无公开退款资料",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "IPLC/IEPL 组合档（7 折参考）",
+        "trafficGB": null,
+        "monthPrice": 16.8,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "原价 ¥24/月，参考优惠码 ll88 享 7 折；具体流量档位以官网为准"
+      }
+    ],
+    "plansStatus": "已核验参考起步价（原价 ¥24/月，7 折后约 ¥16.8/月起）",
+    "startingMonthlyPrice": 16.8,
+    "startingYearlyPrice": null,
+    "pros": [
+      "IPLC/IEPL 组合专线架构，120+ 节点地区分布均衡",
+      "已核验官方线路检测页、面板入口与官方图标"
+    ],
+    "cons": [
+      "详细流量配额与倍率需注册登录后查看"
+    ],
+    "bestFor": "高清流媒体影音用户与需要均衡地区覆盖的日常用户",
+    "notFor": "需注册前查看完整流量表的用户",
+    "sources": [
+      "https://853vip01.liulianyunaff.com",
+      "https://2t216tg6.liulianzzztttzt.sbs",
+      "https://vip.liuliancloud.com/",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验面板入口与品牌资料"
+  },
+  {
+    "id": "shenxing",
+    "rank": 12,
+    "name": "神行加速",
+    "englishName": "Shenxing",
+    "featured": false,
+    "logo": "/images/brands/shenxing.webp",
+    "logoType": "official",
+    "logoSource": "https://jichangssr.vip/images/brands/ (shenxing)",
+    "positioning": "IEPL 智能选路 · 移动端蜂窝/Wi-Fi 切换优化 · 7 折 sx0077",
+    "summary": "神行加速（Shenxing）采用 IEPL 智能选路优化，针对手机蜂窝移动网络与 Wi-Fi 频繁切换场景做了衔接优化，覆盖 100+ 节点。月付原价 ¥23/月起，使用参考 7 折优惠码 sx0077 后约 ¥16.1/月起，适合手机、平板与移动办公用户。",
+    "registerUrl": "https://fugui0077.shenxingaff.com/#/?code=5L345JjO",
+    "panelUrl": "https://downone.shenxingjstt.xyz",
+    "officialSiteUrl": "https://vip.shenxingjs.com",
+    "lineType": "IEPL 智能选路专线（100+ 节点）",
+    "regions": "100+ 主流热门地区（冷门地区覆盖有限）",
+    "trafficMultiplier": "以官网实时节点列表为准",
+    "deviceLimit": "手机、平板与桌面全平台支持",
+    "clients": "Shadowrocket / Clash Verge Rev / Mihomo / v2rayN",
+    "refundPolicy": "暂无公开退款资料",
+    "supportInfo": "面板在线工单/客服入口（具体响应时间待核实）",
+    "operationStatus": "线路检测页与面板入口可正常访问（2026-12-19 核验）",
+    "plans": [
+      {
+        "name": "IEPL 智能选路档（7 折参考）",
+        "trafficGB": null,
+        "monthPrice": 16.1,
+        "quarterPrice": null,
+        "halfYearPrice": null,
+        "yearPrice": null,
+        "onetimePrice": null,
+        "deviceLimit": null,
+        "note": "原价 ¥23/月，参考优惠码 sx0077 享 7 折；具体流量档位以官网为准"
+      }
+    ],
+    "plansStatus": "已核验参考起步价（原价 ¥23/月，7 折后约 ¥16.1/月起）",
+    "startingMonthlyPrice": 16.1,
+    "startingYearlyPrice": null,
+    "pros": [
+      "针对移动网络与 Wi-Fi 切换做了 IEPL 智能选路优化",
+      "已核验官方线路检测页、面板入口与官方图标"
+    ],
+    "cons": [
+      "100+ 节点规模中等，冷门地区覆盖有限，具体套餐配额需登录后核对"
+    ],
+    "bestFor": "手机、平板及经常外出切换蜂窝与 Wi-Fi 的移动办公用户",
+    "notFor": "重度依赖冷门国家节点的用户",
+    "sources": [
+      "https://fugui0077.shenxingaff.com",
+      "https://downone.shenxingjstt.xyz",
+      "https://vip.shenxingjs.com",
+      "https://jichangssr.vip/airports/",
+      "https://fanqiangjichang.cc/"
+    ],
+    "verifiedAt": "2026-12-19",
+    "verificationStatus": "已核验面板入口与品牌资料"
+  }
+]

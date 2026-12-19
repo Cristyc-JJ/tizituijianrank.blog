@@ -1,0 +1,125 @@
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ambientFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(-24px, 18px) scale(1.06);
+  }
+}
+
+.vp-doc > div,
+.ttr-page-enter {
+  animation: pageFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ttr-btn-primary {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: var(--radius-button);
+  background: var(--accent-blue);
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 18px rgba(91, 141, 239, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.ttr-btn-primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transition: left 0.55s ease;
+}
+
+.ttr-btn-primary:hover {
+  background: var(--accent-blue-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(91, 141, 239, 0.32);
+}
+
+.ttr-btn-primary:hover::after {
+  left: 140%;
+}
+
+.ttr-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: var(--radius-button);
+  background: var(--bg-glass-strong);
+  color: var(--text-primary) !important;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.2s ease;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.ttr-btn-secondary:hover {
+  border-color: var(--border-hover);
+  background: var(--accent-blue-soft);
+  color: var(--accent-blue-hover) !important;
+}
+
+.list-move,
+.list-enter-active,
+.list-leave-active {
+  transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.list-enter-from,
+.list-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.list-leave-active {
+  position: absolute;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .glass-hero::before {
+    animation: none;
+  }
+  .glass-card:hover {
+    transform: none;
+  }
+}

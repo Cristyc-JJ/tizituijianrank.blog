@@ -1,0 +1,56 @@
+:root {
+  /* Core Palette - Pure White Glass Knowledge UI */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-glass: rgba(255, 255, 255, 0.72);
+  --bg-glass-strong: rgba(255, 255, 255, 0.88);
+  --bg-silver: #f1f4f7;
+
+  --text-primary: #182230;
+  --text-secondary: #687587;
+  --text-muted: #8a96a6;
+
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-hover: rgba(91, 141, 239, 0.34);
+
+  --accent-blue: #5b8def;
+  --accent-blue-hover: #467ae2;
+  --accent-blue-soft: #edf4ff;
+  --accent-mint-soft: #dff5f0;
+  --accent-mint-text: #116958;
+  --accent-amber-soft: #fef6e7;
+  --accent-amber-text: #946200;
+
+  /* Radii Hierarchy */
+  --radius-hero: 28px;
+  --radius-card: 22px;
+  --radius-brand: 20px;
+  --radius-image: 18px;
+  --radius-popover: 18px;
+  --radius-search: 16px;
+  --radius-button: 14px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-glass: 0 8px 30px rgba(24, 34, 48, 0.045), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --shadow-glass-hover: 0 16px 38px rgba(91, 141, 239, 0.11), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --shadow-soft: 0 4px 16px rgba(24, 34, 48, 0.035);
+
+  /* VitePress Theme Overrides */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f8fafc;
+  --vp-c-bg-elv: rgba(255, 255, 255, 0.92);
+  --vp-c-bg-soft: #f1f4f7;
+  --vp-c-text-1: #182230;
+  --vp-c-text-2: #687587;
+  --vp-c-text-3: #8a96a6;
+  --vp-c-brand-1: #5b8def;
+  --vp-c-brand-2: #467ae2;
+  --vp-c-brand-3: #3668cf;
+  --vp-c-brand-soft: #edf4ff;
+  --vp-c-divider: rgba(148, 163, 184, 0.18);
+  --vp-c-border: rgba(148, 163, 184, 0.22);
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  --vp-layout-max-width: 1440px;
+  --ttr-doc-font-size: 16.5px;
+}

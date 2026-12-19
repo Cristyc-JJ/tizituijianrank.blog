@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /_pagefind/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /_pagefind/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /_pagefind/
+
+Sitemap: https://tizituijianrank.blog/sitemap.xml

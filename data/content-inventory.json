@@ -1,0 +1,776 @@
+[
+  {
+    "file": "about/changelog.md",
+    "url": "/about/changelog",
+    "title": "全站更新记录",
+    "category": "站点规范",
+    "cnChars": 150,
+    "updatedAt": "2026-12-19",
+    "hash": "92334b429868"
+  },
+  {
+    "file": "about/disclaimer.md",
+    "url": "/about/disclaimer",
+    "title": "使用说明与商业推广披露",
+    "category": "站点规范",
+    "cnChars": 211,
+    "updatedAt": "2026-12-19",
+    "hash": "8ae9d4b56265"
+  },
+  {
+    "file": "about/index.md",
+    "url": "/about/",
+    "title": "关于梯子推荐榜：站点定位、资料核验方法与编辑准则",
+    "category": "关于本站",
+    "cnChars": 292,
+    "updatedAt": "2026-12-19",
+    "hash": "3124786a3416"
+  },
+  {
+    "file": "about/privacy.md",
+    "url": "/about/privacy",
+    "title": "隐私政策",
+    "category": "站点规范",
+    "cnChars": 158,
+    "updatedAt": "2026-12-19",
+    "hash": "2d5c8868a6f3"
+  },
+  {
+    "file": "ai/chatgpt.md",
+    "url": "/ai/chatgpt",
+    "title": "ChatGPT 网络连接失败如何排查？地区限制、Cloudflare 验证与流式中断",
+    "category": "AI 使用指南",
+    "cnChars": 6344,
+    "updatedAt": "2026-12-19",
+    "hash": "24a376cb6860"
+  },
+  {
+    "file": "ai/claude.md",
+    "url": "/ai/claude",
+    "title": "Claude 连接异常的网络排查：IP 风控、TLS 与账号保护说明",
+    "category": "AI 使用指南",
+    "cnChars": 7744,
+    "updatedAt": "2026-12-19",
+    "hash": "d261054fe32f"
+  },
+  {
+    "file": "ai/codex.md",
+    "url": "/ai/codex",
+    "title": "Codex 网络环境与终端代理配置（TUN 模式 vs 环境变量）",
+    "category": "AI 使用指南",
+    "cnChars": 6455,
+    "updatedAt": "2026-12-19",
+    "hash": "1860ab30539e"
+  },
+  {
+    "file": "ai/gemini.md",
+    "url": "/ai/gemini",
+    "title": "Gemini 无法正常访问的常见原因与地区匹配排查",
+    "category": "AI 使用指南",
+    "cnChars": 7630,
+    "updatedAt": "2026-12-19",
+    "hash": "601cc5eef875"
+  },
+  {
+    "file": "ai/index.md",
+    "url": "/ai/",
+    "title": "AI 网络使用指南：ChatGPT、Gemini、Claude 与 Codex 连接排查总览",
+    "category": "AI 使用指南",
+    "cnChars": 6180,
+    "updatedAt": "2026-12-19",
+    "hash": "1b897e58ed52"
+  },
+  {
+    "file": "annual/index.md",
+    "url": "/annual/",
+    "title": "年度总结专区：2026 梯子行业复盘与 2027 跨年选购观察",
+    "category": "年度总结",
+    "cnChars": 8867,
+    "updatedAt": "2026-12-19",
+    "hash": "2a5e061dc50c"
+  },
+  {
+    "file": "brands/dalaoyun.md",
+    "url": "/brands/dalaoyun",
+    "title": "大佬云（Dalaoyun）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 5246,
+    "updatedAt": "2026-12-19",
+    "hash": "8a4a828b1117"
+  },
+  {
+    "file": "brands/edgenode.md",
+    "url": "/brands/edgenode",
+    "title": "边缘节点（EdgeNova）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 7152,
+    "updatedAt": "2026-12-19",
+    "hash": "32e7c332b333"
+  },
+  {
+    "file": "brands/guangnianti.md",
+    "url": "/brands/guangnianti",
+    "title": "光年梯（Lightyear）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 5355,
+    "updatedAt": "2026-12-19",
+    "hash": "776f1ed9ecce"
+  },
+  {
+    "file": "brands/huanqiuti.md",
+    "url": "/brands/huanqiuti",
+    "title": "环球梯（Huanqiuti）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 5707,
+    "updatedAt": "2026-12-19",
+    "hash": "8cf95b5bf36a"
+  },
+  {
+    "file": "brands/index.md",
+    "url": "/brands/",
+    "title": "12 家机场品牌档案库：公开套餐、入口与资料核验总览",
+    "category": "品牌资料库",
+    "cnChars": 6230,
+    "updatedAt": "2026-12-19",
+    "hash": "4fd42bf94e3a"
+  },
+  {
+    "file": "brands/jilianyun.md",
+    "url": "/brands/jilianyun",
+    "title": "极连云（JilianCloud）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 5981,
+    "updatedAt": "2026-12-19",
+    "hash": "6b359e67ee01"
+  },
+  {
+    "file": "brands/kexinyun.md",
+    "url": "/brands/kexinyun",
+    "title": "可信云（Kosing）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 5855,
+    "updatedAt": "2026-12-19",
+    "hash": "09b1f43e3161"
+  },
+  {
+    "file": "brands/kuaili.md",
+    "url": "/brands/kuaili",
+    "title": "快狸（KuaiLi）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 6755,
+    "updatedAt": "2026-12-19",
+    "hash": "7ab63f389d4a"
+  },
+  {
+    "file": "brands/liulianyun.md",
+    "url": "/brands/liulianyun",
+    "title": "榴莲云（Liulianyun）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 6178,
+    "updatedAt": "2026-12-19",
+    "hash": "c03b74fa2cf6"
+  },
+  {
+    "file": "brands/shandianshu.md",
+    "url": "/brands/shandianshu",
+    "title": "闪电鼠（Shandianshu）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 6359,
+    "updatedAt": "2026-12-19",
+    "hash": "25ae63d54a3f"
+  },
+  {
+    "file": "brands/shenxing.md",
+    "url": "/brands/shenxing",
+    "title": "神行加速（Shenxing）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 6109,
+    "updatedAt": "2026-12-19",
+    "hash": "e0df4a68b238"
+  },
+  {
+    "file": "brands/sujie.md",
+    "url": "/brands/sujie",
+    "title": "速界（SpeedWorld）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 7576,
+    "updatedAt": "2026-12-19",
+    "hash": "884ea3a06bc3"
+  },
+  {
+    "file": "brands/yunjiexian.md",
+    "url": "/brands/yunjiexian",
+    "title": "云界线（Yunjiexian）品牌档案：套餐价格、入口与核验资料",
+    "category": "品牌档案",
+    "cnChars": 5764,
+    "updatedAt": "2026-12-19",
+    "hash": "b5290bd5acca"
+  },
+  {
+    "file": "budget/index.md",
+    "url": "/budget/",
+    "title": "便宜梯子专区：低预算月付小包、百元内年付与真实成本测算",
+    "category": "便宜梯子",
+    "cnChars": 8170,
+    "updatedAt": "2026-12-19",
+    "hash": "4e7fae5e223b"
+  },
+  {
+    "file": "clients/clash-for-windows.md",
+    "url": "/clients/clash-for-windows",
+    "title": "Clash for Windows 历史版本说明与安全迁移建议",
+    "category": "客户端教程",
+    "cnChars": 5357,
+    "updatedAt": "2026-12-19",
+    "hash": "a86a9f876ac6"
+  },
+  {
+    "file": "clients/clash-verge-rev.md",
+    "url": "/clients/clash-verge-rev",
+    "title": "Clash Verge Rev 完整安装、订阅导入与 TUN 模式使用指南",
+    "category": "客户端教程",
+    "cnChars": 7165,
+    "updatedAt": "2026-12-19",
+    "hash": "2b1b537a2e50"
+  },
+  {
+    "file": "clients/index.md",
+    "url": "/clients/",
+    "title": "客户端教程中心：Windows、macOS、iOS 与路由器代理客户端指南",
+    "category": "客户端教程",
+    "cnChars": 7929,
+    "updatedAt": "2026-12-19",
+    "hash": "ce3739ddc4b3"
+  },
+  {
+    "file": "clients/mihomo.md",
+    "url": "/clients/mihomo",
+    "title": "Mihomo 内核基础知识与规则配置说明",
+    "category": "客户端教程",
+    "cnChars": 7594,
+    "updatedAt": "2026-12-19",
+    "hash": "f345bfed7f9a"
+  },
+  {
+    "file": "clients/openclash.md",
+    "url": "/clients/openclash",
+    "title": "OpenClash 路由器插件安装与旁路由配置要点",
+    "category": "客户端教程",
+    "cnChars": 6481,
+    "updatedAt": "2026-12-19",
+    "hash": "914fb6c5e86e"
+  },
+  {
+    "file": "clients/quantumult-x.md",
+    "url": "/clients/quantumult-x",
+    "title": "Quantumult X（圈X）订阅导入与分流规则指南",
+    "category": "客户端教程",
+    "cnChars": 6647,
+    "updatedAt": "2026-12-19",
+    "hash": "a52e9b1869e2"
+  },
+  {
+    "file": "clients/shadowrocket.md",
+    "url": "/clients/shadowrocket",
+    "title": "Shadowrocket（小火箭）订阅导入与 iPhone 使用教程",
+    "category": "客户端教程",
+    "cnChars": 5777,
+    "updatedAt": "2026-12-19",
+    "hash": "c62d95c149a7"
+  },
+  {
+    "file": "clients/sing-box.md",
+    "url": "/clients/sing-box",
+    "title": "sing-box 配置文件基础说明与通用核心优势",
+    "category": "客户端教程",
+    "cnChars": 7617,
+    "updatedAt": "2026-12-19",
+    "hash": "24ffd10a4803"
+  },
+  {
+    "file": "clients/stash.md",
+    "url": "/clients/stash",
+    "title": "Stash 客户端规则与订阅使用指南（iOS / macOS）",
+    "category": "客户端教程",
+    "cnChars": 7862,
+    "updatedAt": "2026-12-19",
+    "hash": "eaa7fe52d2ec"
+  },
+  {
+    "file": "clients/surge.md",
+    "url": "/clients/surge",
+    "title": "Surge 使用指南（macOS / iOS）：高级网络调试与规则分流",
+    "category": "客户端教程",
+    "cnChars": 8656,
+    "updatedAt": "2026-12-19",
+    "hash": "231ba5a4b379"
+  },
+  {
+    "file": "clients/v2rayn.md",
+    "url": "/clients/v2rayn",
+    "title": "v2rayN 安装与节点管理教程（Windows / Linux）",
+    "category": "客户端教程",
+    "cnChars": 8204,
+    "updatedAt": "2026-12-19",
+    "hash": "52c1ae12ad65"
+  },
+  {
+    "file": "compare/index.md",
+    "url": "/compare/",
+    "title": "机场品牌套餐横向对比工具：月付、年付、流量与每 GB 成本对照",
+    "category": "套餐对比",
+    "cnChars": 5452,
+    "updatedAt": "2026-12-19",
+    "hash": "9447cc745582"
+  },
+  {
+    "file": "faq/index.md",
+    "url": "/faq/",
+    "title": "梯子推荐榜 FAQ 问题库：选购、核验、客户端与排障高频解答",
+    "category": "FAQ 问题库",
+    "cnChars": 8228,
+    "updatedAt": "2026-12-19",
+    "hash": "ee14330c0b15"
+  },
+  {
+    "file": "guide/checklist.md",
+    "url": "/guide/checklist",
+    "title": "购买机场服务前必查的 6 项核对清单与退款条款说明",
+    "category": "选购指南",
+    "cnChars": 9540,
+    "updatedAt": "2026-12-19",
+    "hash": "839f52afda2b"
+  },
+  {
+    "file": "guide/cost-per-gb.md",
+    "url": "/guide/cost-per-gb",
+    "title": "机场每 GB 成本与流量倍率怎么算？避开低价高倍率陷阱",
+    "category": "选购指南",
+    "cnChars": 8099,
+    "updatedAt": "2026-12-19",
+    "hash": "c032956a679c"
+  },
+  {
+    "file": "guide/index.md",
+    "url": "/guide/",
+    "title": "新手如何选梯子：从需求评估到付款核对的完整指南",
+    "category": "选购指南",
+    "cnChars": 10115,
+    "updatedAt": "2026-12-19",
+    "hash": "97a613d07ab2"
+  },
+  {
+    "file": "guide/monthly-vs-yearly.md",
+    "url": "/guide/monthly-vs-yearly",
+    "title": "机场月付和年付有什么区别？如何权衡折扣与风险",
+    "category": "选购指南",
+    "cnChars": 8983,
+    "updatedAt": "2026-12-19",
+    "hash": "5cbc64ad1313"
+  },
+  {
+    "file": "guide/onetime-traffic.md",
+    "url": "/guide/onetime-traffic",
+    "title": "机场不限时流量套餐适合哪些人？优缺点与重置规则",
+    "category": "选购指南",
+    "cnChars": 8815,
+    "updatedAt": "2026-12-19",
+    "hash": "50a85ade3ff6"
+  },
+  {
+    "file": "guide/verify-info.md",
+    "url": "/guide/verify-info",
+    "title": "机场品牌更换域名后如何确认入口？判断资料是否过期的方法",
+    "category": "选购指南",
+    "cnChars": 9734,
+    "updatedAt": "2026-12-19",
+    "hash": "bc8cc6b6a4ab"
+  },
+  {
+    "file": "high-speed/index.md",
+    "url": "/high-speed/",
+    "title": "高速梯子专区：IPLC/IEPL 专线架构、2.5Gbps 端口与 x1 倍率参考",
+    "category": "高速梯子",
+    "cnChars": 7128,
+    "updatedAt": "2026-12-19",
+    "hash": "f0fa0db64511"
+  },
+  {
+    "file": "index.md",
+    "url": "/",
+    "title": "梯子推荐榜：2026-2027 机场推荐排行榜、品牌资料库与网络科普",
+    "category": "首页",
+    "cnChars": 0,
+    "updatedAt": "2026-12-19",
+    "hash": "a4909ee16ed6"
+  },
+  {
+    "file": "knowledge/dns-explained.md",
+    "url": "/knowledge/dns-explained",
+    "title": "DNS 解析如何影响网页打开速度与代理分流？",
+    "category": "网络科普",
+    "cnChars": 7987,
+    "updatedAt": "2026-12-19",
+    "hash": "980c68d89739"
+  },
+  {
+    "file": "knowledge/index.md",
+    "url": "/knowledge/",
+    "title": "网络科普百科：代理原理、线路架构、协议与网络指标解析",
+    "category": "网络科普",
+    "cnChars": 8190,
+    "updatedAt": "2026-12-19",
+    "hash": "3874a95d3016"
+  },
+  {
+    "file": "knowledge/ipv4-vs-ipv6.md",
+    "url": "/knowledge/ipv4-vs-ipv6",
+    "title": "IPv4 与 IPv6 对代理连接有什么影响？",
+    "category": "网络科普",
+    "cnChars": 7247,
+    "updatedAt": "2026-12-19",
+    "hash": "36d970eb76fc"
+  },
+  {
+    "file": "knowledge/latency-jitter-loss.md",
+    "url": "/knowledge/latency-jitter-loss",
+    "title": "网络延迟、抖动和丢包有什么区别？为什么延迟低体验不一定好",
+    "category": "网络科普",
+    "cnChars": 7142,
+    "updatedAt": "2026-12-19",
+    "hash": "b29197aa5765"
+  },
+  {
+    "file": "knowledge/line-types.md",
+    "url": "/knowledge/line-types",
+    "title": "直连、中转、BGP、IEPL 和 IPLC 有什么区别？机场线路架构深度科普",
+    "category": "网络科普",
+    "cnChars": 5681,
+    "updatedAt": "2026-12-19",
+    "hash": "48022bffb5dc"
+  },
+  {
+    "file": "knowledge/mtu-explained.md",
+    "url": "/knowledge/mtu-explained",
+    "title": "MTU 不匹配为什么会造成连接异常？（网页卡半截、图片加载失败）",
+    "category": "网络科普",
+    "cnChars": 6388,
+    "updatedAt": "2026-12-19",
+    "hash": "766b14a591c1"
+  },
+  {
+    "file": "knowledge/protocols.md",
+    "url": "/knowledge/protocols",
+    "title": "TCP、UDP、TLS 与 QUIC 在代理连接中的区别",
+    "category": "网络科普",
+    "cnChars": 5652,
+    "updatedAt": "2026-12-19",
+    "hash": "e32314f9f44c"
+  },
+  {
+    "file": "knowledge/residential-vs-datacenter-ip.md",
+    "url": "/knowledge/residential-vs-datacenter-ip",
+    "title": "住宅 IP 与机房 IP 有什么区别？为什么影响 AI 与流媒体风控",
+    "category": "网络科普",
+    "cnChars": 9268,
+    "updatedAt": "2026-12-19",
+    "hash": "4845d753c0c9"
+  },
+  {
+    "file": "knowledge/vpn-vs-airport.md",
+    "url": "/knowledge/vpn-vs-airport",
+    "title": "VPN 与机场订阅有什么区别？技术原理、分流能力与使用边界",
+    "category": "网络科普",
+    "cnChars": 7538,
+    "updatedAt": "2026-12-19",
+    "hash": "ecf84b696eda"
+  },
+  {
+    "file": "ranking/2026.md",
+    "url": "/ranking/2026",
+    "title": "2026 年度梯子排行榜：主流品牌公开套餐与月付门槛对照",
+    "category": "年度排行榜",
+    "cnChars": 8383,
+    "updatedAt": "2026-12-19",
+    "hash": "627c4c221697"
+  },
+  {
+    "file": "ranking/2027.md",
+    "url": "/ranking/2027",
+    "title": "2027 年度梯子排行榜：跨年续费前瞻与品牌资料核对",
+    "category": "年度排行榜",
+    "cnChars": 6569,
+    "updatedAt": "2026-12-19",
+    "hash": "40e487a56b50"
+  },
+  {
+    "file": "ranking/airport.md",
+    "url": "/ranking/airport",
+    "title": "机场品牌专榜：12 家收录机场的面板架构与核验状态总览",
+    "category": "分项排行榜",
+    "cnChars": 7871,
+    "updatedAt": "2026-12-19",
+    "hash": "7cffd14c5c56"
+  },
+  {
+    "file": "ranking/beginner.md",
+    "url": "/ranking/beginner",
+    "title": "新手梯子推荐榜：低上手门槛与多客户端支持参考",
+    "category": "分项排行榜",
+    "cnChars": 5416,
+    "updatedAt": "2026-12-19",
+    "hash": "a31947f4dc43"
+  },
+  {
+    "file": "ranking/budget.md",
+    "url": "/ranking/budget",
+    "title": "便宜梯子榜：低预算月付体验与轻量年付方案整理",
+    "category": "分项排行榜",
+    "cnChars": 7257,
+    "updatedAt": "2026-12-19",
+    "hash": "13ec153e19c2"
+  },
+  {
+    "file": "ranking/high-speed.md",
+    "url": "/ranking/high-speed",
+    "title": "高速梯子参考榜：专线架构说明与影响速率的核心指标",
+    "category": "分项排行榜",
+    "cnChars": 8747,
+    "updatedAt": "2026-12-19",
+    "hash": "e98a46f0acac"
+  },
+  {
+    "file": "ranking/index.md",
+    "url": "/ranking/",
+    "title": "梯子推荐综合排行榜（2026-2027）：12 家品牌资料透明度与套餐对照",
+    "category": "梯子排行榜",
+    "cnChars": 8562,
+    "updatedAt": "2026-12-19",
+    "hash": "4a115dd62b1c"
+  },
+  {
+    "file": "ranking/stable.md",
+    "url": "/ranking/stable",
+    "title": "稳定性参考榜：晚高峰可用性、多入口冗余与长线参考",
+    "category": "分项排行榜",
+    "cnChars": 8532,
+    "updatedAt": "2026-12-19",
+    "hash": "a336ef5a98c2"
+  },
+  {
+    "file": "ranking/value.md",
+    "url": "/ranking/value",
+    "title": "性价比梯子排行榜：按每 GB 成本与流量倍率核算",
+    "category": "分项排行榜",
+    "cnChars": 6655,
+    "updatedAt": "2026-12-19",
+    "hash": "f1aece2147ef"
+  },
+  {
+    "file": "recommend/2026.md",
+    "url": "/recommend/2026",
+    "title": "2026 梯子推荐：年度主流机场与梯子服务整理",
+    "category": "年度推荐",
+    "cnChars": 10661,
+    "updatedAt": "2026-12-19",
+    "hash": "d2f3f407bb7f"
+  },
+  {
+    "file": "recommend/2027.md",
+    "url": "/recommend/2027",
+    "title": "2027 梯子推荐：新年度品牌选择与套餐核对指南",
+    "category": "年度推荐",
+    "cnChars": 10588,
+    "updatedAt": "2026-12-19",
+    "hash": "acf082d15bbf"
+  },
+  {
+    "file": "recommend/beginner.md",
+    "url": "/recommend/beginner",
+    "title": "新手梯子推荐：购买前必须检查的 6 项核心信息",
+    "category": "场景推荐",
+    "cnChars": 8171,
+    "updatedAt": "2026-12-19",
+    "hash": "8fd647676a4f"
+  },
+  {
+    "file": "recommend/budget.md",
+    "url": "/recommend/budget",
+    "title": "便宜梯子推荐：低预算用户如何比较月付小包与年付小包",
+    "category": "场景推荐",
+    "cnChars": 8033,
+    "updatedAt": "2026-12-19",
+    "hash": "9ac5c7836f5d"
+  },
+  {
+    "file": "recommend/high-speed.md",
+    "url": "/recommend/high-speed",
+    "title": "高速梯子推荐：影响连接速率的核心因素与专线参考",
+    "category": "场景推荐",
+    "cnChars": 9616,
+    "updatedAt": "2026-12-19",
+    "hash": "4b252752ff83"
+  },
+  {
+    "file": "recommend/index.md",
+    "url": "/recommend/",
+    "title": "梯子推荐专题总览：按年度、速度、稳定性与预算精准筛选",
+    "category": "梯子推荐",
+    "cnChars": 6152,
+    "updatedAt": "2026-12-19",
+    "hash": "19632fdc9eec"
+  },
+  {
+    "file": "recommend/long-term.md",
+    "url": "/recommend/long-term",
+    "title": "长期使用梯子参考：多周期规划、备用方案与可持续性评估",
+    "category": "场景推荐",
+    "cnChars": 9354,
+    "updatedAt": "2026-12-19",
+    "hash": "a89f1094a4b9"
+  },
+  {
+    "file": "recommend/reliable.md",
+    "url": "/recommend/reliable",
+    "title": "好用的梯子需要具备哪些条件？从体验、规则到售后的完整清单",
+    "category": "场景推荐",
+    "cnChars": 8151,
+    "updatedAt": "2026-12-19",
+    "hash": "7e2ef535842a"
+  },
+  {
+    "file": "recommend/stable.md",
+    "url": "/recommend/stable",
+    "title": "稳定梯子推荐：如何判断长期连接稳定性与抗波动能力",
+    "category": "场景推荐",
+    "cnChars": 9130,
+    "updatedAt": "2026-12-19",
+    "hash": "f7168ff2b78d"
+  },
+  {
+    "file": "recommend/value.md",
+    "url": "/recommend/value",
+    "title": "性价比梯子推荐：价格、流量、倍率与付款周期深度分析",
+    "category": "场景推荐",
+    "cnChars": 11912,
+    "updatedAt": "2026-12-19",
+    "hash": "701ff6a86240"
+  },
+  {
+    "file": "reviews/edgenode-review.md",
+    "url": "/reviews/edgenode-review",
+    "title": "边缘节点（EdgeNova）深度资料评测：10 档套餐、IPLC 规则与适用边界",
+    "category": "品牌评测",
+    "cnChars": 7090,
+    "updatedAt": "2026-12-19",
+    "hash": "459879202acc"
+  },
+  {
+    "file": "reviews/index.md",
+    "url": "/reviews/",
+    "title": "品牌深度评测专栏：公开套餐、线路资料与客观优缺点分析",
+    "category": "品牌评测",
+    "cnChars": 7697,
+    "updatedAt": "2026-12-19",
+    "hash": "d4b4922fc957"
+  },
+  {
+    "file": "reviews/kexinyun-review.md",
+    "url": "/reviews/kexinyun-review",
+    "title": "可信云套餐结构与梯度性价比评测",
+    "category": "品牌评测",
+    "cnChars": 7492,
+    "updatedAt": "2026-12-19",
+    "hash": "4634a24e1e7d"
+  },
+  {
+    "file": "reviews/kuaili-sujie-review.md",
+    "url": "/reviews/kuaili-sujie-review",
+    "title": "快狸与速界入门档位横向评测：15 元月付小包对比",
+    "category": "品牌评测",
+    "cnChars": 7684,
+    "updatedAt": "2026-12-19",
+    "hash": "2c56a21a7f12"
+  },
+  {
+    "file": "stable/index.md",
+    "url": "/stable/",
+    "title": "稳定梯子专区：双入口冗余、多站 BGP 与长连接可靠性参考",
+    "category": "稳定梯子",
+    "cnChars": 9753,
+    "updatedAt": "2026-12-19",
+    "hash": "3585a05e454f"
+  },
+  {
+    "file": "troubleshooting/all-timeout.md",
+    "url": "/troubleshooting/all-timeout",
+    "title": "所有节点超时应该如何排查？按顺序自检的 6 个步骤",
+    "category": "故障排查",
+    "cnChars": 5823,
+    "updatedAt": "2026-12-19",
+    "hash": "385b7122097a"
+  },
+  {
+    "file": "troubleshooting/connected-no-internet.md",
+    "url": "/troubleshooting/connected-no-internet",
+    "title": "代理连接成功但网页无法打开怎么办？规则、浏览器代理与端口冲突排查",
+    "category": "故障排查",
+    "cnChars": 7035,
+    "updatedAt": "2026-12-19",
+    "hash": "9b3107f8f22f"
+  },
+  {
+    "file": "troubleshooting/dns-leak.md",
+    "url": "/troubleshooting/dns-leak",
+    "title": "DNS 泄漏与 WebRTC 泄漏应该如何检测与修复？",
+    "category": "故障排查",
+    "cnChars": 7748,
+    "updatedAt": "2026-12-19",
+    "hash": "76afc09cccd4"
+  },
+  {
+    "file": "troubleshooting/index.md",
+    "url": "/troubleshooting/",
+    "title": "故障排查中心：按症状快速定位梯子与客户端网络问题",
+    "category": "故障排查",
+    "cnChars": 8064,
+    "updatedAt": "2026-12-19",
+    "hash": "7b39ea1bf8c8"
+  },
+  {
+    "file": "troubleshooting/peak-hour-slow.md",
+    "url": "/troubleshooting/peak-hour-slow",
+    "title": "晚高峰连接缓慢、视频一直缓冲怎么办？",
+    "category": "故障排查",
+    "cnChars": 6897,
+    "updatedAt": "2026-12-19",
+    "hash": "c533045f5ea6"
+  },
+  {
+    "file": "troubleshooting/subscription-failed.md",
+    "url": "/troubleshooting/subscription-failed",
+    "title": "订阅更新失败或节点没有变化怎么办？常见报错排查",
+    "category": "故障排查",
+    "cnChars": 7481,
+    "updatedAt": "2026-12-19",
+    "hash": "848e2698ee20"
+  },
+  {
+    "file": "troubleshooting/tun-issues.md",
+    "url": "/troubleshooting/tun-issues",
+    "title": "Windows 系统代理与 TUN 虚拟网卡模式的区别及故障处理",
+    "category": "故障排查",
+    "cnChars": 6933,
+    "updatedAt": "2026-12-19",
+    "hash": "c0e7ee61f70b"
+  },
+  {
+    "file": "updates/index.md",
+    "url": "/updates/",
+    "title": "品牌更新日志与行业动态：12 家品牌入口、套餐与协议核验时间线",
+    "category": "品牌更新日志",
+    "cnChars": 6091,
+    "updatedAt": "2026-12-19",
+    "hash": "168689aad4ff"
+  }
+]
