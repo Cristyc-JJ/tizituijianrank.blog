@@ -1,5 +1,5 @@
 const HOST = 'tizituijianrank.blog';
-const KEY = '7e54118026f54d11bcd4a942b921265a';
+const KEY = '63f5aadf507c42e090fca6bf353f7662';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 const keyRes = await fetch(KEY_LOCATION, { signal: AbortSignal.timeout(10000) });
