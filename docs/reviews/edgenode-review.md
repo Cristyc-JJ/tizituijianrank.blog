@@ -22,7 +22,10 @@ showPromo: false
 
 - **品牌中文名称**：边缘节点
 - **英文标识**：EdgeNova
-- **官方注册入口（商业推广）**：`https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9`
+- **官方注册入口（商业推广，以下 3 个入口随机跳转）**：
+  - `https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9`
+  - `https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9`
+  - `https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9`
 - **已核验官方面板域名**：`https://7m1rdjbx.lonka.click`（由官方线路检测页公开配置解析获取）
 - **官网参考域名**：`https://edgenova.cc`（由面板公开访客接口 `comm/config` 返回）
 - **官方品牌图标**：已同步并本地部署官方 `.webp` 图标（`/images/brands/edgenode.webp`）

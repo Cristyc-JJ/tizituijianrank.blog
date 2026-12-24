@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { getBrandById, formatPrice, calcPerGb } from '../data/brands';
+import { getBrandById, formatPrice, calcPerGb, handleBrandRegisterClick } from '../data/brands';
 
 const props = defineProps<{
   brandId: string;
@@ -33,6 +33,8 @@ const brand = computed(() => getBrandById(props.brandId));
             target="_blank"
             rel="noopener noreferrer sponsored"
             class="ttr-btn-primary"
+            @click="handleBrandRegisterClick(brand, $event)"
+            @auxclick="handleBrandRegisterClick(brand, $event)"
           >
             前往官方注册入口
           </a>

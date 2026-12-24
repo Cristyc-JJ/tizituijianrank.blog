@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { useData } from 'vitepress';
 import rankingsRaw from '../../../../data/rankings.json';
-import { getBrandById, formatPrice } from '../data/brands';
+import { getBrandById, formatPrice, handleBrandRegisterClick } from '../data/brands';
 
 interface RankingEntry {
   rank: number;
@@ -121,6 +121,8 @@ const enrichedItems = computed(() =>
             target="_blank"
             rel="noopener noreferrer sponsored"
             class="ttr-btn-primary"
+            @click="handleBrandRegisterClick(item.brand, $event)"
+            @auxclick="handleBrandRegisterClick(item.brand, $event)"
           >
             前往官方入口
           </a>

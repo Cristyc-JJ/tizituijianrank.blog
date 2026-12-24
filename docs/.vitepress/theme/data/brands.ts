@@ -24,6 +24,7 @@ export interface BrandItem {
   positioning: string;
   summary: string;
   registerUrl: string;
+  registerUrls?: string[];
   panelUrl: string;
   officialSiteUrl: string;
   lineType: string;
@@ -64,4 +65,19 @@ export function formatPrice(price: number | null): string {
 export function calcPerGb(price: number | null, gb: number | null): string {
   if (price === null || !gb || gb <= 0) return '待核实';
   return `¥${(price / gb).toFixed(2)}/GB`;
+}
+
+export function pickBrandRegisterUrl(brand: BrandItem): string {
+  const pool = brand.registerUrls && brand.registerUrls.length > 0
+    ? brand.registerUrls
+    : [brand.registerUrl];
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+export function handleBrandRegisterClick(brand: BrandItem, event: MouseEvent): void {
+  if (!brand.registerUrls || brand.registerUrls.length <= 1) return;
+  const target = event.currentTarget as HTMLAnchorElement | null;
+  if (target) {
+    target.href = pickBrandRegisterUrl(brand);
+  }
 }

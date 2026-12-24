@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { BrandItem } from '../data/brands';
-import { formatPrice } from '../data/brands';
+import { formatPrice, handleBrandRegisterClick } from '../data/brands';
 
 defineProps<{
   brand: BrandItem;
@@ -60,6 +60,8 @@ defineProps<{
         target="_blank"
         rel="noopener noreferrer sponsored"
         class="ttr-btn-primary"
+        @click="handleBrandRegisterClick(brand, $event)"
+        @auxclick="handleBrandRegisterClick(brand, $event)"
       >
         官网入口
       </a>

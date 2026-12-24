@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
-import { brandsData, formatPrice, calcPerGb } from '../data/brands';
+import { brandsData, formatPrice, calcPerGb, handleBrandRegisterClick } from '../data/brands';
 
 const selectedIds = ref<string[]>(['edgenode', 'jilianyun', 'guangnianti', 'sujie']);
 
@@ -99,7 +99,13 @@ function getEntryPlanPerGb(id: string): string {
           <tr>
             <td><strong>官网注册入口</strong></td>
             <td v-for="b in selectedBrands" :key="b.id">
-              <a :href="b.registerUrl" target="_blank" rel="noopener noreferrer sponsored">前往查看</a>
+              <a
+                :href="b.registerUrl"
+                target="_blank"
+                rel="noopener noreferrer sponsored"
+                @click="handleBrandRegisterClick(b, $event)"
+                @auxclick="handleBrandRegisterClick(b, $event)"
+              >前往查看</a>
             </td>
           </tr>
         </tbody>

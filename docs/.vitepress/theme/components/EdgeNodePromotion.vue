@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { getFeaturedBrand, formatPrice } from '../data/brands';
+import { getFeaturedBrand, formatPrice, handleBrandRegisterClick } from '../data/brands';
 
 const props = withDefaults(defineProps<{
   variant?: 'hero' | 'banner' | 'ranking' | 'inline' | 'footer' | 'sidebar';
@@ -51,6 +51,8 @@ const lowestYear = computed(() => formatPrice(brand.value.startingYearlyPrice));
           target="_blank"
           rel="noopener noreferrer sponsored"
           class="ttr-btn-primary"
+          @click="handleBrandRegisterClick(brand, $event)"
+          @auxclick="handleBrandRegisterClick(brand, $event)"
         >
           前往官方注册
         </a>

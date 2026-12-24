@@ -10,7 +10,12 @@
     "logoSource": "https://jichangssr.vip/images/brands/ (edgenode)",
     "positioning": "本站唯一重点推荐 · 全线 IPLC 专线 · 1x 倍率 · 不限设备数",
     "summary": "边缘节点（EdgeNova）定位高端全线 IPLC 专线架构（最高 2.5Gbps），覆盖 200+ 全球节点，全节点 x1 倍率且不限同时在线设备数，兼顾晚高峰稳定性、多周期月付/年付（¥15/月体验包、¥89/年小包、¥23.5/月标准档）及永久不限时 200G/450G 方案。参考优惠码 xk808 / by668。",
-    "registerUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "registerUrl": "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "registerUrls": [
+      "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9"
+    ],
     "panelUrl": "https://7m1rdjbx.lonka.click",
     "officialSiteUrl": "https://edgenova.cc",
     "lineType": "全线 IPLC 专线（最高 2.5Gbps，晚高峰不限速）",
@@ -148,7 +153,9 @@
     "bestFor": "追求晚高峰低抖动 IPLC 专线、多设备同时在线以及套餐规则透明的主力用户",
     "notFor": "寻找几元钱超低价共享节点的用户",
     "sources": [
-      "https://cristyc.edgenovaaff.cc",
+      "https://vip02.edgenovaaff.cc",
+      "https://vip03.edgenovaaff.cc",
+      "https://vip01.edgenovaaff.cc",
       "https://7m1rdjbx.lonka.click",
       "https://edgenova.cc",
       "https://jichangssr.vip/airports/",
